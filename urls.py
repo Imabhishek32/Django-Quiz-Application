@@ -1,0 +1,8 @@
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path('', views.start_quiz, name='start_quiz'),
+    path('question/<int:q_no>/', views.question_view, name='question_view'),
+    path('result/', views.result_view, name='result_view'),
+]
